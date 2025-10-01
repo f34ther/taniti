@@ -1,0 +1,280 @@
+body {
+    background-color:rgb(228, 226, 224);
+    font-size: larger;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: -15%;
+    padding-bottom: -15%;
+}
+
+.image-container img {
+    display: block;
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color:aliceblue;
+    text-align: center;
+    font-size: xx-large;
+    
+}
+
+h1 {
+    font-family: "elsie swash caps";
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* position: fixed; */
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 1%;
+    border-style: ridge;
+    color: rgb(12, 64, 80);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    padding-right: 2%;
+    background-color: rgb(223, 213, 189);
+    border-radius: 15px;
+}
+
+:visited {
+    color: rgb(167, 18, 212);
+    
+    
+}
+
+h3 {
+     display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-family: 'elsie swash caps';
+    font-size: xx-large;
+    margin-bottom: 0%;
+    margin-top: 0%;
+}
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-family: 'Tangerine';
+    font-size: xx-large;
+    margin-bottom: 0%;
+}
+
+.pageinfo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+#lodging {
+    padding-top: 15%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-content: right;
+    justify-content: right;
+}
+
+#island_info {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-content: right;
+    justify-content: right;
+}
+
+h2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+footer {
+    background-color: rgb(223, 213, 189);
+    height: 2.5rem;
+    width: 100%;
+    border-style: ridge;
+    border-radius: 15px;
+     position: fixed; 
+    bottom: 0;
+    margin-bottom: 10px;
+}
+
+/* #trip {
+    padding-top: 10px;
+} */
+
+.links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.page {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    /* min-height: 100vh; */
+    /* align-items: center; */
+    /* justify-content: ; */
+}
+
+.rest {
+    display: flex;
+    flex-direction: row;
+    /* justify-content: center; */
+    align-content: baseline;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+
+.eat {
+    padding-left: 50px;
+}
+
+.beach-rest {
+    height: 250px;
+    width: auto;
+}
+
+#restfaq {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-bottom: 3%;
+}
+
+.endcap {
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    margin-left: 5%;
+}
+
+#waterfall {
+    height: 250px;
+    width: auto;
+    margin-right: 15%;
+}
+#cooking {
+    height: 250px;
+    width: auto;
+}
+
+#grocery {
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    padding-bottom: 3%;
+    margin-top: -2%;
+}
+
+#renthouse {
+    height: 450px;
+    width: 100%;
+    object-fit: contain;
+    opacity: 85%;
+}
+#hotel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 450px;
+    width: auto;
+    object-fit: contain;
+    padding: -5%;
+}
+
+.hotel {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+}
+/* .img-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: -15%;
+    padding-bottom: -15%;
+}
+
+.img-container img {
+    display: block;
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+}*/
+
+.overlaid {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: black;
+    /* font-size: x-small; */
+    font-size: 7rem;
+} 
+    
+.hotel-img {
+    overflow: hidden;
+}
+
+#brekkie {
+    width: auto;
+    height:450px;
+    object-fit: cover;
+    /* opacity: 60%; */
+}
+
+.checked {
+    color: goldenrod
+}
+
+#rating {
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+.rent-contain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#renting {
+    display: flex;
+    flex-direction: column;
+    align-content: right;
+}
+
+#bikes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-bottom: 3%;
+}
+
+#answers {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
